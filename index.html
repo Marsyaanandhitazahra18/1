@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page - Website Saya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🌟 Website Saya</div>
+            <ul class="menu">
+                <li><a href="index.html">Main Page</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Selamat Datang di Main Page</h1>
+        <p>Ketik sesuatu di bawah, lalu klik "Tampilkan" untuk muncul di web ini!</p>
+        <form id="input-form">
+            <input type="text" id="user-input" placeholder="Ketik sesuatu di sini..." required>
+            <button type="submit">Tampilkan</button>
+        </form>
+        <div id="display-area" class="display-area">
+            <!-- Teks yang diketik akan muncul di sini -->
+        </div>
+    </section>
+
+    <section class="content">
+        <h2>Tentang Website Ini</h2>
+        <p>Website ini dibuat untuk menampilkan profil, proyek, dan fitur interaktif. Anda bisa login untuk akses lebih lanjut.</p>
+        <img src="images/banner.jpg" alt="Banner Website" class="banner-img"> <!-- Foto banner dari file terpisah -->
+
+        <h2>Menu Utama</h2>
+        <div class="menu-items">
+            <div class="item">
+                <h3>📖 Profile</h3>
+                <p>Pelajari lebih lanjut tentang saya dan pengalaman saya.</p>
+                <a href="profile.html">Lihat Profile</a>
+            </div>
+            <div class="item">
+                <h3>🚀 Proyek</h3>
+                <p>Lihat proyek-proyek saya yang menarik.</p>
+                <a href="#projects">Lihat Proyek</a>
+            </div>
+            <div class="item">
+                <h3>📧 Kontak</h3>
+                <p>Hubungi saya untuk kolaborasi.</p>
+                <a href="mailto:email@anda.com">Kirim Email</a>
+            </div>
+        </div>
+
+        <div id="projects" class="projects">
+            <h2>Proyek Saya</h2>
+            <div class="project-grid">
+                <div class="project">
+                    <img src="images/project1.jpg" alt="Proyek Web 1"> <!-- Foto dari file terpisah -->
+                    <h4>Proyek Web 1</h4>
+                    <p>Deskripsi proyek ini: Website responsif dengan HTML, CSS, dan JS.</p>
+                </div>
+                <div class="project">
+                    <img src="images/project2.jpg" alt="Proyek Web 2"> <!-- Foto dari file terpisah -->
+                    <h4>Proyek Web 2</h4>
+                    <p>Deskripsi proyek ini: Aplikasi to-do list interaktif.</p>
+                </div>
+                <div class="project">
+                    <img src="images/project3.jpg" alt="Proyek Web 3"> <!-- Foto tambahan dari file terpisah -->
+                    <h4>Proyek Web 3</h4>
+                    <p>Deskripsi proyek ini: Portfolio dengan galeri gambar.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="posts">
+            <h2>Postingan Terbaru</h2>
+            <div class="post-grid">
+                <div class="post">
+                    <img src="images/post1.jpg" alt="Postingan 1"> <!-- Foto dari file terpisah -->
+                    <div class="post-content">
+                        <h4>Tutorial HTML untuk Pemula</h4>
+                        <p class="date">15 Oktober 2023</p>
+                        <p>Pelajari dasar-dasar HTML dalam 10 menit. Cocok untuk yang baru mulai coding...</p>
+                        <a href="#" class="read-more">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                <div class="post">
+                    <img src="images/post2.jpg" alt="Postingan 2"> <!-- Foto dari file terpisah -->
+                    <div class="post-content">
+                        <h4>Tips Desain Web Responsif</h4>
+                        <p class="date">10 Oktober 2023</p>
+                        <p>Buat website yang terlihat bagus di semua device dengan CSS media queries...</p>
+                        <a href="#" class="read-more">Baca Selengkapnya</a>
+                    </div>
+                </div>
+                <div class="post">
+                    <img src="images/post3.jpg" alt="Postingan 3"> <!-- Foto dari file terpisah -->
+                    <div class="post-content">
+                        <h4>Proyek Pribadi: Aplikasi To-Do</h4>
+                        <p class="date">5 Oktober 2023</p>
+                        <p>Bagikan pengalaman membuat app to-do sederhana dengan JavaScript...</p>
+                        <a href="#" class="read-more">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Website Saya. Dibuat dengan VS Code. | <a href="profile.html">Profile</a> | <a href="login.html">Login</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
